@@ -121,7 +121,15 @@
             "name": "Quais são as formas de pagamento?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "As formas de pagamento variam conforme o plano e podem envolver serviços de terceiros. Consulte a equipe para confirmar os meios aceitos, eventuais tarifas e condições de parcelamento antes de contratar."
+              "text": "No pagamento à vista via Pix ou boleto, há 15% de desconto sobre o valor equivalente a 12 mensalidades. Se preferir o pagamento mensal recorrente, pague apenas a taxa de agendamento; a próxima parcela será lançada e enviada no mês seguinte."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O que acontece ao clicar no botão de contratação?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Você será direcionado à página de agendamento para seguir com a contratação do plano."
             }
           },
           {
@@ -137,7 +145,7 @@
             "name": "Como funcionam renovação e cancelamento?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "As condições de renovação e cancelamento não estão detalhadas neste material. Solicite os termos contratuais vigentes antes de concluir a contratação."
+              "text": "O cancelamento pode ser solicitado após o período mínimo de 12 meses. Se o cliente cancelar antes desse prazo, poderá haver cobrança da taxa de setup. Consulte as condições aplicáveis ao plano."
             }
           },
           {
@@ -395,11 +403,11 @@
               <div class="text-center">
                 <span class="section-kicker">Escolha como pagar</span>
                 <h2 class="h4 fw-bold mt-1 mb-3">
-                  Mensal ou anual: você decide
+                  À vista ou mensal recorrente: você decide
                 </h2>
               </div>
               <div
-                aria-label="Modalidade de cobrança"
+                aria-label="Forma de pagamento"
                 class="btn-group billing-options"
                 role="group"
               >
@@ -409,23 +417,23 @@
                   data-billing="monthly"
                   type="button"
                 >
-                  Mensal</button
+                  Mensal recorrente</button
                 ><button
                   aria-pressed="false"
                   class="btn btn-outline-primary"
                   data-billing="annual"
                   type="button"
                 >
-                  Anual <span class="badge text-bg-success">15% OFF</span>
+                  À vista <span class="badge text-bg-success">15% OFF</span>
                 </button>
               </div>
               <p class="billing-description mb-0" id="billingDescription">
-                Cartão de crédito recorrente por 12 meses, com renovação
-                automática.
+                No agendamento, pague apenas a taxa de agendamento. A próxima
+                parcela será lançada e enviada no mês seguinte.
               </p>
               <p class="small text-secondary mb-0 mt-1">
-                No plano anual, pague via Pix ou boleto e economize 15% no valor
-                de 12 mensalidades.
+                No pagamento à vista via Pix ou boleto, economize 15% sobre o
+                valor de 12 mensalidades.
               </p>
             </div>
           </section>
@@ -982,15 +990,15 @@
             <div class="subscription-terms">
               <strong>Condições da assinatura</strong>
               <p class="mb-1">
-                Plano mensal: cobrança recorrente no cartão de crédito por um
-                período inicial de 12 meses, com renovação automática. Para
-                evitar a renovação, o cliente deve solicitar o cancelamento com
-                no mínimo 30 dias de antecedência da próxima cobrança.
+                Plano mensal recorrente: no agendamento, pague apenas a taxa de
+                agendamento. A próxima parcela será lançada e enviada no mês
+                seguinte. O cancelamento pode ser solicitado após o período
+                mínimo de 12 meses. Se cancelar antes desse prazo, poderá haver
+                cobrança da taxa de setup.
               </p>
               <p class="mb-0">
-                Plano anual: pagamento antecipado via Pix ou boleto, com 15% de
-                desconto sobre o valor equivalente a 12 mensalidades. O desconto
-                é aplicado ao total anual.
+                Pagamento à vista via Pix ou boleto: 15% de desconto sobre o
+                valor equivalente a 12 mensalidades.
               </p>
             </div>
           </div>
@@ -1191,10 +1199,11 @@
                     id="faq5"
                   >
                     <div class="accordion-body">
-                      As formas de pagamento variam conforme o plano e podem
-                      envolver serviços de terceiros. Consulte a equipe para
-                      confirmar os meios aceitos, eventuais tarifas e condições
-                      de parcelamento antes de contratar.
+                      No pagamento à vista via Pix ou boleto, há 15% de desconto
+                      sobre o valor equivalente a 12 mensalidades. Se preferir
+                      o pagamento mensal recorrente, pague apenas a taxa de
+                      agendamento; a próxima parcela será lançada e enviada no
+                      mês seguinte.
                     </div>
                   </div>
                 </div>
@@ -1242,13 +1251,10 @@
                     id="faq7"
                   >
                     <div class="accordion-body">
-                      No plano mensal, a cobrança é recorrente no cartão de
-                      crédito durante o período de 12 meses, com renovação
-                      automática. Para não renovar, o cliente deve comunicar o
-                      cancelamento com pelo menos 30 dias de antecedência da
-                      próxima cobrança. No plano anual, o pagamento é antecipado
-                      via Pix ou boleto, com 15% de desconto sobre o total de 12
-                      mensalidades.
+                      O cancelamento pode ser solicitado após o período mínimo
+                      de 12 meses. Se o cliente cancelar antes desse prazo,
+                      poderá haver cobrança da taxa de setup. Consulte as
+                      condições aplicáveis ao plano.
                     </div>
                   </div>
                 </div>
@@ -1304,6 +1310,30 @@
                       o Ilimitado é anunciado sem limites comerciais de produtos
                       e vendas, sujeito à validação técnica e contratual. Um
                       consultor pode ajudar a avaliar sua operação.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      aria-controls="faq10"
+                      aria-expanded="false"
+                      class="accordion-button collapsed"
+                      data-bs-target="#faq10"
+                      data-bs-toggle="collapse"
+                      type="button"
+                    >
+                      O que acontece ao clicar no botão de contratação?
+                    </button>
+                  </h3>
+                  <div
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion"
+                    id="faq10"
+                  >
+                    <div class="accordion-body">
+                      Você será direcionado à página de agendamento para seguir
+                      com a contratação do plano.
                     </div>
                   </div>
                 </div>

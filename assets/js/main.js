@@ -20,14 +20,14 @@ document.addEventListener("DOMContentLoaded", function () {
         equivalent = total / 12;
       price.innerHTML =
         mode === "annual"
-          ? `${money(equivalent)}<span class="fs-6 fw-semibold">/mês</span><span class="price-detail">${money(total)} à vista por ano</span>`
-          : `${money(monthly)}<span class="fs-6 fw-semibold">/mês</span><span class="price-detail">Cartão recorrente · 12 meses</span>`;
+          ? `${money(equivalent)}<span class="fs-6 fw-semibold">/mês</span><span class="price-detail">${money(total)} à vista via Pix ou boleto</span>`
+          : `${money(monthly)}<span class="fs-6 fw-semibold">/mês</span><span class="price-detail">Taxa de agendamento no início</span>`;
     });
     if (billingDescription)
       billingDescription.textContent =
         mode === "annual"
-          ? "Pagamento antecipado via Pix ou boleto, com 15% de desconto no total de 12 meses."
-          : "Cartão de crédito recorrente por 12 meses, com renovação automática.";
+          ? "Pagamento à vista via Pix ou boleto, com 15% de desconto sobre o valor de 12 mensalidades."
+          : "No agendamento, pague apenas a taxa de agendamento. A próxima parcela será lançada e enviada no mês seguinte.";
   }
   billingButtons.forEach((button) =>
     button.addEventListener("click", () => setBilling(button.dataset.billing)),

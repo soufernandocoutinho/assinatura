@@ -16,18 +16,19 @@ document.addEventListener("DOMContentLoaded", function () {
     });
     document.querySelectorAll(".subscription-price").forEach((price) => {
       const monthly = Number(price.dataset.monthly.replace(",", "."));
-      const total = monthly * 12 * 0.85,
-        equivalent = total / 12;
+      const totalCents = Math.round(monthly * 100 * 12 * 0.85);
+      const total = totalCents / 100;
+      const equivalent = Math.round(totalCents / 12) / 100;
       price.innerHTML =
         mode === "annual"
           ? `${money(equivalent)}<span class="fs-6 fw-semibold">/mês</span><span class="price-detail">${money(total)} à vista via Pix ou boleto</span>`
-          : `${money(monthly)}<span class="fs-6 fw-semibold">/mês</span><span class="price-detail">Taxa de agendamento no início</span>`;
+          : `${money(monthly)}<span class="fs-6 fw-semibold">/mês</span>`;
     });
     if (billingDescription)
       billingDescription.textContent =
         mode === "annual"
           ? "Pagamento à vista via Pix ou boleto, com 15% de desconto sobre o valor de 12 mensalidades."
-          : "No agendamento, pague apenas a taxa de agendamento. A próxima parcela será lançada e enviada no mês seguinte.";
+          : "No agendamento, pague apenas a taxa de setup. A próxima parcela será lançada e enviada no mês seguinte.";
   }
   billingButtons.forEach((button) =>
     button.addEventListener("click", () => setBilling(button.dataset.billing)),
